@@ -1,0 +1,24 @@
+{
+    "positions": [
+        {
+            "id": "chef",
+            "title": "Chef",
+            "type": "Full-time"
+        },
+        {
+            "id": "server",
+            "title": "Server / Wait Staff",
+            "type": "Part-time / Full-time"
+        },
+        {
+            "id": "kitchen",
+            "title": "Kitchen Staff",
+            "type": "Full-time"
+        },
+        {
+            "id": "other",
+            "title": "Other",
+            "type": ""
+        }
+    ]
+}
